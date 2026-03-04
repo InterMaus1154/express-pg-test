@@ -1,0 +1,27 @@
+{
+  "name": "express-pg-test",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/InterMaus1154/express-pg-test#readme",
+  "bugs": {
+    "url": "https://github.com/InterMaus1154/express-pg-test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InterMaus1154/express-pg-test.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "pg-promise": "^12.6.1"
+  }
+}
